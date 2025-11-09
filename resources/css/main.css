@@ -1,0 +1,1789 @@
+/* ==========================================================================
+   Base styles: opinionated defaults
+   ========================================================================== */
+
+html {
+  color: #222;
+  font-size: 1em;
+  line-height: 1.4;
+}
+
+/*
+ * Remove text-shadow in selection highlight:
+ * https://twitter.com/miketaylr/status/12228805301
+ *
+ * Vendor-prefixed and regular ::selection selectors cannot be combined:
+ * https://stackoverflow.com/a/16982510/7133471
+ *
+ * Customize the background color to match your design.
+ */
+
+
+
+
+/*
+ * A better looking default horizontal rule
+ */
+
+hr {
+  display: block;
+  height: 1px;
+  border: 0;
+  border-top: 1px solid #ccc;
+  margin: 1em 0;
+  padding: 0;
+}
+
+/*
+ * Remove the gap between audio, canvas, iframes,
+ * images, videos and the bottom of their containers:
+ * https://github.com/h5bp/html5-boilerplate/issues/440
+ */
+
+audio,
+canvas,
+iframe,
+img,
+svg,
+video {
+  vertical-align: middle;
+}
+
+/*
+ * Remove default fieldset styles.
+ */
+
+fieldset {
+  border: 0;
+  margin: 0;
+  padding: 0;
+}
+
+/*
+ * Allow only vertical resizing of textareas.
+ */
+
+textarea {
+  resize: vertical;
+}
+
+/* ==========================================================================
+   Author's custom styles
+   ========================================================================== */
+@font-face {
+  font-family: 'bahnschrift';
+  src: url(../fonts/bahnschrift.ttf);
+}
+
+@font-face {
+  font-family: 'roboto-bold';
+  src: url(../fonts/Roboto-Bold.ttf);
+}
+
+@font-face {
+  font-family: 'roboto-regular';
+  src: url(../fonts/Roboto-Regular.ttf);
+}
+
+body{
+  font-family: 'roboto-regular';
+  color: #444D54;
+}
+
+h1, h2, h3, h4, h5, h6{
+  font-family: 'bahnschrift';
+}
+
+h1 span, h2 span, h3 span, h4 span, h5 span, h6 span{
+  font-weight: 900;
+}
+
+h1, h2, h3, h4, h5, h6{
+  margin: 0;
+}
+
+h2{
+  font-size: 50px;
+  font-weight: 100;
+  color: #444D54;
+}
+
+h3{
+  font-size: 20px;
+}
+
+h5{
+  font-size: 24px;
+  font-weight: bolder;
+}
+
+h6{
+  font-size: 15px;
+  font-weight: bolder;
+}
+
+p{
+  font-family: 'roboto-regular';
+  font-size: 15px;
+  color: #444d5496;
+  line-height: 1.2;
+}
+
+.bg-oscuro-p{
+  background-color: #444D54;
+}
+
+.text-red{
+  color: #FF0000;
+}
+
+.text-plomo{
+  color: #444D54;
+}
+
+a {
+ color: #fff !important;
+ text-decoration: none !important;
+}
+
+.carousel-caption h1{
+  font-size: 60px;
+  margin: 21px 0;
+}
+
+.carousel-caption h5{
+  font-size: 20px;
+  margin: 30px 0;
+  font-weight: normal;
+}
+
+.carousel-caption button{  
+  border-color: #dc3545 !important;
+}
+
+.carousel-caption button:hover{  
+  border-color: #dc3545 !important;
+}
+
+.carousel-caption button h5{
+  margin: 5px !important;
+  font-weight: normal;
+}
+
+.carousel-caption {
+  bottom: 33%;
+  right: 32%;
+  left: 30%;
+}
+
+header{
+  position: fixed;
+  width: 100%;
+  justify-content: space-around;
+  transition: 0.7s;
+  z-index: 9;
+  background-color: rgba(0, 0, 0, 0.3);
+}
+
+header .abajo{
+  background-color: #fff ;
+}
+
+header.abajo.navbar{
+  padding-top: 0;
+  padding-bottom: 0;
+}
+
+header.abajo .navbar-light .navbar-nav .nav-link{
+  color: #444D54 !important;
+}
+
+.navbar-light .navbar-light .navbar-nav .nav-link,
+.navbar-light .navbar-nav .nav-link{
+  color: #fff;
+  font-family: 'Roboto-Regular';
+}
+
+.navbar-light .navbar-nav .nav-link:hover{
+  color: #FF0000 !important;
+}
+
+.navbar-expand-lg .navbar-nav .nav-link {
+  padding: 0 21px;
+}
+
+.dropdown-menu {
+  padding: 0;
+  margin-top: 31px !important;
+  background-color: #fff;
+  border: 0px solid #fff;
+  border-radius: 0px 0px 3px 3px;
+  box-shadow: 1px 1px 15px rgb(0 0 0 / 20%);
+}
+
+.dropdown-item {
+  padding: 12px 20px;
+  color: #444D54 !important;
+  font-size: 12px;
+  border: 0;
+  font-family: 'bahnschrift';
+}
+
+.dropdown-item li:hover {
+  background-color: #444D54 !important;
+}
+
+.carousel-indicators [data-bs-target] {
+  width: 10px;
+  height: 10px;
+  border-radius: 25px;
+  border-top: 0px solid transparent;
+  border-bottom: 0px solid transparent;
+  transition: opacity .5s ease !important;
+  background-color: #FF0000;
+}
+
+.owl-theme .owl-nav [class*=owl-]:hover {
+  background: #FF0000;
+}
+
+.galeria .owl-prev {
+  left: -53px;
+  top: 40%;
+  color: #444D54 !important;
+}
+
+.galeria .owl-prev:hover {
+  background-color: #F7F7F7 !important;
+}
+
+.galeria .owl-next {
+  right: -53px;
+  top: 40%;
+  color: #444D54 !important;
+}
+
+.galeria .owl-next:hover {
+  background-color: #F7F7F7 !important;
+}
+
+.owl-theme .owl-dots .owl-dot.active span, 
+.owl-theme .owl-dots .owl-dot:hover span {
+    background: #FF0000;
+}
+
+.linea-separadora-m {
+  height: 100%;
+  border-right: solid #CCCCCC 1px;
+}
+
+.proyectos{
+  margin: 90px auto;
+}
+
+.proyectos .col-md-4,
+.servicios .col-md-4{
+  width: 26%;
+  margin: 0 13px;
+}
+
+.proyectos button{
+  position: absolute;
+  left: 52%;
+  margin-left: -45px;
+  top: -15px;
+  font-size: 12px;
+  font-family: 'roboto-regular';
+}
+
+.proyectos button span{
+  font-family: 'roboto-bold';
+}
+
+.proyectos .button{
+  position: relative;
+}
+
+.proyectos .btn-danger {
+  color: #fff;
+  background-color: #FF0000;
+  border-color: #FF0000;
+}
+
+.proytext{
+  padding: 22px 23px;
+  height: 150px;
+}
+
+.proytext p{
+  width: 67%;
+  margin: 0;
+}
+
+.servtext{
+  padding: 27px 27px;
+  height: 290px;
+}
+
+.linea-red{
+  height: 5px;
+  width: 31.5%;
+  background-color: #FF0000;
+  margin: 20px 0px;
+}
+
+.bg-gris{
+  background-color: #e6e6e654;
+}
+
+.linea-gris-p{
+  width: 0px;
+  height: 97%;
+  border-right: 1px solid #dee2e6;
+}
+
+.linea-gris{
+  width: 100%;
+  height: 2px;
+  border-bottom: 1px solid #dee2e6;
+  margin-bottom: 20px;
+}
+
+footer .rsociales{
+  width: 20% !important;
+}
+
+footer .col-md-1{
+  width: 43px;
+}
+
+.col-md-7 {
+  width: 62.333333%;
+}
+
+.download{
+  background-color: #444D54;
+}
+ 
+.p-rzavala-d .col-md-6.img-rzavala-1{
+  background-image: url(../img/ramon-zavala-int.jpg);
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+.p-catari-d .col-md-6.img-catari-1{
+  background-image: url(../img/catari--interior.jpg);
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+.p-rzavala-d .separacion{
+  height: 89px;
+  width: 0px;
+}
+
+.p-rzavala-d .row,
+.p-catari-d .row{
+  width: 90%;
+  height: 100%;
+  margin: 0px 62px;
+}
+
+.p-rzavala-d h5,
+.p-catari-d h5{
+  font-size: 21px !important;
+}
+
+.p-rzavala-d .col-md-6,
+.p-catari-d .col-md-6{
+  width: 46%;
+}
+
+.p-rzavala-d .list-group,
+.p-catari-d .list-group{
+  padding-left: 21px !important;
+  font-family: 'roboto-regular';
+  font-size: 16px;
+}
+
+.t-rzavala .w-50{
+  width: 58%!important;
+}
+
+.t-rzavala .w-25{
+  width: 30%!important;
+}
+
+.img-catari-logo{
+ height: 29%; 
+}
+
+.img-catari-logo img{
+  margin-left: auto;
+  display: block;
+}
+
+.map iframe{
+  width:100% !important;
+}
+
+.text-proyectos-e p{
+  color: #fff !important;
+}
+
+.respaldo .col-md-4{
+  width: 27% !important;
+}
+
+.respaldo h2{
+  color: #fff;
+}
+
+.text-proyectos-e{
+  padding:12px 0;
+}
+
+.t-info{
+  padding: 87px 72px;
+}
+
+.container.di-cons{
+  width: 84%!important;
+  margin-top: 3%;
+}
+
+.container.di-cons h3{
+  font-size: 28px !important;
+  color: #444D54;
+}
+
+.container.di-cons p{
+  font-size: 19px !important;
+}
+
+.container.di-cons .linea-red{
+  width: 19% !important;
+}
+
+.t-contact h3{
+  font-size: 28px;
+}
+
+.contactenos .col-md-4.img-contacto{
+  background-image: url(../img/img-contato-1.jpg);
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+.form-contac{
+  width: 48%!important;
+  padding-bottom: 70px;
+  margin: 42px auto;
+}
+
+.form button{
+  background-color: #FF0000;
+  border-color: #FF0000;
+  padding: 11px 0px;
+  font-family: 'Roboto-Regular';
+  font-size: 15px;
+}
+
+.form button:hover{
+  background-color: #fff;
+  border-color: #FF0000;
+  color: #FF0000;
+}
+
+.form-control{
+  border: 1px solid #E0E0E0;
+  color: #444D54 !important;
+  font-family: 'Roboto-Regular';
+  font-size: 13px !important;
+  padding: 17px 36px;
+}
+
+textarea.form-control {
+  min-height: calc(12em + 0.75rem + 3px) !important;
+}
+
+.g-recaptcha{
+  transform: scale(0.84);
+  transform-origin: 0 0;
+}
+
+.formulario-flotante{
+  padding: 7px 16px;
+  font-size: 9px;
+}
+
+.formulario-flotante button{
+  font-size: 10.5px;
+}
+
+.form-flotante{
+  position:fixed; 
+  right: 0; 
+  top: 50%; 
+  margin-top: -200px;
+  height: 500px; 
+  z-index:999;
+}
+
+.form-relative{
+  position:relative !important; 
+  height: 100% !important;
+}
+
+.form-flotante-2 {
+  position: absolute; 
+  top: 0; 
+  right:-250px; 
+  width: 250px; 
+  height: 396px; 
+  background: #fff;
+  -webkit-box-shadow: -1px 2px 18px 11px rgb(0 0 0 / 20%);
+  -moz-box-shadow: -1px 2px 18px 11px rgba(0,0,0,.2);
+  box-shadow: -32px 8px 21px 10px  rgb(0 0 0 / 20%);
+}
+
+.form-flotante-2 .button-escribenos {
+  position: absolute;
+  width: 396px;
+  height: 36px;
+  line-height: 40px;
+  top: 180px;
+  right: 69px;
+  padding-left: 20px;
+  border-radius: 5px 5px 0 0!important;
+  transform: rotate(270deg);
+  background: #FF0000;
+  color: #fff;
+  font-size: 14px;
+  cursor: pointer;
+  background-image: url(../img/icon-cruz.png);
+  background-repeat: no-repeat;
+  background-position: 359px 9px;
+  background-size: 19px;
+}
+
+.button-escribenos.oculto {
+  background-image: url(../img/icon-cruz.png);
+  background-repeat: no-repeat;
+  background-position: 359px 9px;
+  background-size: 19px;
+}
+
+.button-escribenos.visible {
+  background-image: url(../img/icon-cruz.png);
+  background-repeat: no-repeat;
+  background-position: 359px 9px;
+  background-size: 19px;
+}
+
+.cforms .button {
+  background: #FF0000;
+  border: 1px solid #FF0000;
+  color: #fff;
+  height: 33px;
+  margin: 13px 0px;
+  border-radius: 3px;
+  text-transform: uppercase;
+  transition: all 0.2s;
+  width: 100%;
+}
+
+.cforms .button:hover {
+  background: #fff;
+  border: 1px solid #FF0000 !important;
+  color: #444D54;
+  height: 33px;
+  margin: 13px 0px;
+}
+
+.cforms .button2 {
+  float: left;
+  margin-top: 10px;
+  color: #fff;
+  padding: 14px 20px;
+  font-size: 14px;
+  font-weight: 500;
+  background: #FF0000;
+  border: 1px solid #FF0000;
+  border-radius: 3px;
+  font-family: 'roboto-regular';
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.cforms .button2:hover {
+  background: #727272;
+  border: 1px solid #393939;
+}
+
+.cforms .btnFlotante {
+  margin-left: 10px;
+}
+
+.cforms .input input{
+  width: 219px;
+  height: 28px;
+  margin: 6px 0px;
+  border: 1px solid #E0E0E0;
+  font-size: 11px !important;
+  color: #727272;
+  font-family: 'bahnschrift';
+  padding: 5px 7px;
+}
+
+.modal-footer {
+  padding: 2px 3px !important;
+}
+
+.modal-footer .btn-primary:hover {
+  color: #fff;
+  background-color: #d30909;
+  border-color: #FF0000;
+}
+
+.modal-footer .btn-primary{
+  color: #fff;
+  background-color: #d30909;
+  border-color: #FF0000;
+}
+
+.form-whatsapp{
+  position: absolute; 
+  bottom: 0; 
+  right: 0; 
+  width: 100px; 
+  height: 100px; 
+}
+
+.whatsapp-icon {
+  margin-top: 0px;
+  width: 90px;
+}
+
+.close {
+  float: right;
+  font-size: 1.40625rem;
+  font-weight: 600;
+  line-height: 1;
+  color: #000;
+  text-shadow: none;
+  opacity: .5;
+}
+
+button.close {
+  padding: 0;
+  background-color: transparent;
+  border: 0;
+  -webkit-appearance: none;
+}
+
+.modal .close {
+  font-weight: 100;
+}
+
+.modal-body > .close {
+  position: absolute;
+  top: 0;
+  right: 0;
+  padding: 0.5rem 0.75rem;
+  z-index: 1;
+}
+
+.close:not(:disabled):not(.disabled) {
+  cursor: pointer;
+}
+
+.dropdown-item:hover,
+.dropdown-item:active,
+.dropdown-item:focus{
+  background-color: rgba(0, 0, 0, 0.3);
+}
+
+.owl-dots{
+  position: absolute;
+  bottom: 15px;
+  width: 100%;
+}
+
+.owl-nav{
+  position: absolute;
+  width: 100%;
+  top: 0;
+  height: 100%;
+}
+
+.owl-prev{
+  position: absolute;
+  left: 20px;
+  top: 50%;
+  margin-top:-15px;
+  font-size: 50px !important;
+  color: #FFFFFF !important;
+}
+
+.owl-next{
+  position: absolute;
+  right: 20px;
+  top: 50%;
+  margin-top:-15px;
+  font-size: 50px !important;
+  color: #FFFFFF !important;
+}
+/* ==========================================================================
+   Helper classes
+   ========================================================================== */
+
+/*
+ * Hide visually and from screen readers
+ */
+
+.hidden,
+[hidden] {
+  display: none !important;
+}
+
+/*
+ * Hide only visually, but have it available for screen readers:
+ * https://snook.ca/archives/html_and_css/hiding-content-for-accessibility
+ *
+ * 1. For long content, line feeds are not interpreted as spaces and small width
+ *    causes content to wrap 1 word per line:
+ *    https://medium.com/@jessebeach/beware-smushed-off-screen-accessible-text-5952a4c2cbfe
+ */
+
+.sr-only {
+  border: 0;
+  clip: rect(0, 0, 0, 0);
+  height: 1px;
+  margin: -1px;
+  overflow: hidden;
+  padding: 0;
+  position: absolute;
+  white-space: nowrap;
+  width: 1px;
+  /* 1 */
+}
+
+/*
+ * Extends the .sr-only class to allow the element
+ * to be focusable when navigated to via the keyboard:
+ * https://www.drupal.org/node/897638
+ */
+
+.sr-only.focusable:active,
+.sr-only.focusable:focus {
+  clip: auto;
+  height: auto;
+  margin: 0;
+  overflow: visible;
+  position: static;
+  white-space: inherit;
+  width: auto;
+}
+
+/*
+ * Hide visually and from screen readers, but maintain layout
+ */
+
+.invisible {
+  visibility: hidden;
+}
+
+/*
+ * Clearfix: contain floats
+ *
+ * For modern browsers
+ * 1. The space content is one way to avoid an Opera bug when the
+ *    `contenteditable` attribute is included anywhere else in the document.
+ *    Otherwise it causes space to appear at the top and bottom of elements
+ *    that receive the `clearfix` class.
+ * 2. The use of `table` rather than `block` is only necessary if using
+ *    `:before` to contain the top-margins of child elements.
+ */
+
+.clearfix::before,
+.clearfix::after {
+  content: " ";
+  display: table;
+}
+
+.clearfix::after {
+  clear: both;
+}
+
+/* ==========================================================================
+   EXAMPLE Media Queries for Responsive Design.
+   These examples override the primary ('mobile first') styles.
+   Modify as content requires.
+   ========================================================================== */
+@media only screen and (max-width: 1560px){
+  .carousel-caption {
+    bottom: 18%;
+    right: 25%;
+    left: 26%;
+  }   
+}
+
+@media only screen and (max-width: 1399px) {
+  .p-rzavala-d .col-md-6.img-rzavala-1,
+  .p-catari-d .col-md-6.img-catari-1 {
+    min-width: 537px;
+  }
+  .p-rzavala-d .list-group
+  .p-catari-d .list-group {
+    font-size: 15px;
+  }
+  .t-rzavala .w-50 {
+    width: 67%!important;
+  }
+}
+
+@media only screen and (max-width: 1280px){
+  .carousel-caption {
+    bottom: 10%;
+    right: 16%;
+    left: 17%;
+  }
+  .w-25 {
+    width: 28%!important;
+  }
+  .w-50 {
+    width: 60%!important;
+  }
+}
+
+@media only screen and (max-width: 1199px) {
+  .proyectos .col-md-4, .servicios .col-md-4 {
+    width: 32%;
+    margin: 0;
+  }
+  .img-catari-logo img {
+    width: 65px;
+  }
+  .p-rzavala-d .col-md-6.img-rzavala-1,
+  .p-catari-d .col-md-6.img-catari-1 {
+    min-width: 449px;
+    min-height: 482px;
+  }
+  .p-rzavala-d h5,
+  .p-catari-d h5 {
+    font-size: 17px !important;
+  }
+  .p-rzavala-d .list-group,
+  .p-catari-d .list-group {
+    font-size: 13px;
+  }
+  .p-rzavala-d .row,
+  .p-catari-d .row {
+    width: 100%;
+    height: 100%;
+    margin: 0px;
+  }
+  
+  .img-catari-logo {
+    height: 27%;
+  }
+
+  .p-rzavala-d .col-md-6,
+  .p-catari-d .col-md-6 {
+    width: 50%;
+  }
+
+  footer .rsociales {
+    width: 28% !important;
+  }
+
+  footer .col-md-2.rs {
+    flex: 0 0 auto;
+    width: 15%;
+  }
+  .w-25 {
+    width: 32%!important;
+  }
+  .w-50 {
+    width: 68%!important;
+  }
+}
+
+@media only screen and (max-width: 1120px) {
+  .carousel-caption h5 {
+    font-size: 19px;
+    margin: 0px 0;
+  }
+
+  .carousel-caption h1 {
+    font-size: 55px;
+    margin: 15px 0;
+  }
+
+  .carousel-caption button h5 {
+    margin: 2px !important;
+  }
+}
+
+@media only screen and (max-width: 1050px){
+  h5 {
+    font-size: 20px;
+  }
+}
+
+@media only screen and (max-width: 991px){
+  h2 {
+    font-size: 41px;
+  }
+  
+  h3 {
+    font-size: 18px;
+  }
+
+  h5 {
+    font-size: 16px;
+  }
+
+  h6 {
+    font-size: 12px;
+  }
+
+  p {
+    font-size: 11px;
+  }
+
+  .carousel-caption h1 {
+    font-size: 48px;
+    margin: 12px 0;
+  }
+
+  .carousel-caption h5 {
+    font-size: 16px;
+    margin: 0;
+  }
+  .py-5 {
+    padding-top: 0rem!important;
+    padding-bottom: 2rem!important;
+  }
+
+  .proytext p {
+    width: 86%;
+    margin: 0;
+  }
+
+  .proyectos button {
+    font-size: 11px;
+  }
+  .servtext {
+    padding: 23px 28px;
+    height: 248px;
+  }
+  
+  .container, .container-md, .container-sm {
+    max-width: 836px;
+  }
+
+  footer .col-md-1 {
+    width: 25px;
+    margin: 0px 15px;
+  }
+
+  footer .col-md-7 {
+    width: 57.333333%;
+  }
+  footer .rsociales {
+    padding: 0 !important;
+  }
+  .navbar-expand-lg .navbar-nav .nav-link {
+    padding: 3px 0px;
+  }
+  .p-rzavala-d .col-md-6.img-rzavala-1,
+  .p-catari-d .col-md-6.img-catari-1 {
+    min-width: 461px !important; 
+  }
+  .p-rzavala-d .p-5,
+  .p-catari-d .p-5 {
+    padding: 30px !important;
+  }
+  .p-rzavala-d h5,
+  .p-catari-d h5 {
+    font-size: 13px !important;
+  }
+  .p-rzavala-d .list-group,
+  .p-catari-d .list-group {
+    font-size: 12px;
+  }
+  .p-rzavala-d .col-md-6,
+  .p-catari-d .col-md-6 {
+    width: 58% !important;
+  }
+  .p-rzavala-d .separacion{
+    height: 10px;
+  }
+  .t-rzavala .w-25 {
+    width: 33%!important;
+    padding: 0px 5px;
+  }
+  .t-rzavala .w-50 {
+    width: 67%!important;
+    padding: 0px 8px;
+  }
+}
+
+@media only screen and (max-width: 880px){
+  h2 {
+    font-size: 38px;
+  }
+  h3 {
+    font-size: 16px;
+  }
+  .carousel-caption h1 {
+    font-size: 37px;
+    margin: 5px 0;
+  }
+
+  .carousel-caption h5 {
+    margin: 7px;
+  }
+
+  .carousel-caption button h5 {
+    margin: 0px !important;
+  }
+
+  .carousel-caption {
+    bottom: 16%;
+    right: 27%;
+    left: 29%;
+  }
+  .w-50 {
+    width: 63%!important;
+  }
+  .w-25 {
+    width: 33%!important;
+  }
+}
+
+@media only screen and (max-width: 847px){
+  .carousel-caption {
+    bottom: 11%;
+    right: 19%;
+    left: 20%;
+  }
+  .carousel-caption h5 {
+    font-size: 13px;
+  }
+  header {
+    background-color: rgb(0 0 0 / 43%);
+  }
+  .carousel-caption {
+    bottom: 11%;
+    right: 19%;
+    left: 20%;
+  }
+  .p-rzavala-d .col-md-6,
+  .p-catari-d .col-md-6 {
+    width: 67% !important;
+  }
+}
+
+@media only screen and (max-width: 820px){
+  .container, .container-md, .container-sm {
+    max-width: 722px;
+  }
+  footer .pt-5 {
+    padding-top: 0px !important;
+  }
+}
+
+@media only screen and (max-width: 820px){
+  .linea-gris-p {
+    border-right: 0px solid #dee2e6;
+  }
+}
+
+@media only screen and (max-width: 767px){
+  h2 {
+    font-size: 33px;
+  }
+  h3 {
+    font-size: 14px;
+  }
+  p {
+    margin-bottom: 0;
+  }
+  .carousel-caption h1 {
+    font-size: 31px;
+  }
+  .carousel-caption {
+    bottom: 11%;
+    right: 21%;
+    left: 24%;
+  }
+  .w-25 {
+    width: 33%!important;
+    padding: 0px 5px;
+  }
+  .w-50 {
+    width: 65%!important;
+    padding: 0px 4px;
+  }
+}
+@media only screen and (max-width: 750px){
+  .p-rzavala-d .col-md-6.img-rzavala-1,
+  .p-catari-d .col-md-6.img-catari-1 {
+    min-width: 411px !important;
+    min-height: 496px;
+  }
+  .p-rzavala-d .col-md-6,
+  .p-catari-d .col-md-6 {
+    width: 69% !important;
+  }
+}
+
+@media only screen and (max-width: 715px){
+  h5 {
+    font-size: 13px;
+  }
+
+  p {
+    font-size: 10.5px;
+  }
+  .p-rzavala-d .col-md-6.img-rzavala-1,
+  .p-catari-d .col-md-6.img-catari-1 {
+    min-height: 581px;
+  }
+}
+
+@media only screen and (max-width: 640px){
+  .p-rzavala-d .col-md-6.img-rzavala-1,
+  .p-catari-d .col-md-6.img-catari-1 {
+    min-height: 514px;
+  }
+  .w-50 {
+    width: 38%!important;
+    padding: 6px 0;
+  }
+}
+
+@media only screen and (max-width: 574px){
+  .icons .col-md-2{
+    padding: 5px 14px;
+  }
+  
+  .t-catari .icons .col-md-2 {
+    width: 50%;
+  }
+
+  .t-rzavala .icons .w-50{
+    width: 41%!important;
+    display: table;
+    height:46px;
+  }
+  .t-rzavala .icons .w-50 p{
+    display: table-cell;
+    vertical-align: middle;
+    font-size: 10px;
+  }
+}
+
+@media only screen and (max-width: 570px){
+  h2 {
+    font-size: 22px;
+  }
+  h2 {
+    font-size: 22px;
+  }
+  h5 {
+    font-size: 11px;
+  }
+  h6 {
+    font-size: 9px;
+  }
+  p {
+    font-size: 10px;
+  }
+  header .navbar {
+    padding-top: 3px;
+    padding-bottom: 3px;
+  }
+  header img{
+    max-width: 60% !important;
+  }
+  header .navbar-toggler {
+    padding: 2px 8px;
+    font-size: 15px;
+  }
+  .carousel-caption h1 {
+    font-size: 17px;
+  }
+  .carousel-caption h5 {
+    font-size: 10px;
+  }
+  .carousel-caption {
+    bottom: 15%;
+    right: 30%;
+    left: 30%;
+  }
+  .carousel-indicators [data-bs-target] {
+    width: 6px;
+    height: 6px;
+  }
+  .proyectos {
+    margin: 30px auto;
+  }
+
+  .py-5 {
+    padding-bottom: 14px!important;
+  }
+  .proyectos .col-md-4, .servicios .col-md-4 {
+    padding: 0px 7px;
+  }
+  .proytext {
+    padding: 16px 15px;
+    height: 107px;
+  }
+  .proytext p {
+    width: 85%;
+    margin: 0;
+  }
+  .servtext {
+    padding: 14px 14px;
+    height: 190px;
+  }
+  .proyectos button {
+    font-size: 9px;
+    left: 58%;
+  }
+  .nosotros .pt-5 {
+    padding-top: 0rem!important;
+  }
+  .nosotros img{
+    width: 50%;
+    margin: 0px 97px;
+  }
+  .container.di-cons h3 {
+    font-size: 20px !important;
+  }
+  .container.di-cons p {
+    font-size: 14px !important;
+  }
+  .respaldo .pt-5 {
+    padding-top: 0rem!important;
+  }
+  .respaldo .mt-4 {
+    margin-top: 0.5rem!important;
+    margin-bottom: 15px;
+  }
+  .respaldo .col-md-4 {
+    width: 45% !important;
+  }
+  .container, .container-md, .container-sm {
+    max-width: 467px;
+  }
+  .p-rzavala-d .col-md-6,
+  .p-catari-d .col-md-6 {
+    width: 100% !important;
+  }
+  .p-rzavala-d .row,
+  .p-catari-d .row {
+    width: 100%;
+    margin: 0;
+  }
+  .img-catari-logo img {
+    margin-left: auto;
+    width: 72px;
+  }
+  .img-catari-logo {
+    height: 20%;
+  }
+  .p-rzavala-d h5,
+  .p-catari-d h5 {
+    font-size: 16px !important;
+  }
+  .p-rzavala-d .col-md-6.img-rzavala-1,
+  .p-catari-d .col-md-6.img-catari-1 {
+    min-height: 456px;
+  }
+  .p-rzavala-d .list-group,
+  .p-catari-d .list-group {
+    font-size: 13px;
+  }
+  .p-5 {
+    padding: 2rem!important;
+  }
+  .w-50 {
+    width: 40%!important;
+    padding: 6px 0;
+  }
+  .w-50 {
+    width: 56%!important;
+  }
+  .owl-theme .owl-nav [class*=owl-] {
+    color: #FFF;
+    font-size: 14px;
+    margin: 0px 19px;
+  }
+  .form-whatsapp {
+    width: 78px;
+    height: 103px;
+  }
+  .contactenos .col-md-4.img-contacto {
+    min-height: 234px;
+  }
+  .t-info {
+    padding: 22px 72px;
+  }
+  .t-info h6 {
+    font-size: 10px;
+  }
+  .t-info p {
+    font-size: 11px;
+  }
+  .form-contac {
+    width: 86%!important;
+  }
+  .t-rzavala .icons .w-50 {
+    width: 56%!important;
+  }
+  
+  .galeria.rz .pt-3{
+    padding-top: 2rem!important;
+  }
+  .download .col-2 {
+    padding: 0px 7px;
+  }
+}
+
+@media only screen and (max-width: 500px){
+  .formulario-flotante {
+    font-size: 8px !important;
+    right: -15px !important;
+  }
+  .form-flotante-2{
+    width: 200px;
+    height: 363px;
+    right: -197px;
+  }
+  .cforms .input input {
+    width: 167px;
+  }
+  .form-flotante-2 .button-escribenos {
+    top: 164px;
+    right: 32px;
+    width: 363px;
+    height: 35px;
+    font-size: 12px;
+    background-position: 332px 10px;
+    background-size: 16px;
+  }
+  .button-escribenos.visible {
+    background-position: 332px 10px;
+    background-size: 16px;
+  }
+  .button-escribenos.oculto {
+    background-position: 332px 10px;
+    background-size: 16px;
+  }
+  .formulario-flotante button {
+    height: 31px;
+    font-size: 10px;
+  }
+}
+
+@media only screen and (max-width: 440px){
+  .p-rzavala-d .col-md-6.img-rzavala-1,
+  .p-catari-d .col-md-6.img-catari-1 {
+    min-height: 422px;
+    min-width: 100% !important;
+  }
+  .t-rzavala .icons .col-md-2 {
+    width: 49%;
+  }
+  .t-rzavala .w-25 {
+    padding: 0px 10px;
+  }
+}
+
+@media only screen and (max-width: 420px){
+  h5 {
+    font-size: 14px;
+  }
+  h6 {
+    font-size: 11px;
+  }
+  p {
+    font-size: 11px;
+  }
+  header img {
+    max-width: 40% !important;
+  }
+  header .px-5 {
+    padding-right: 1rem!important;
+    padding-left: 1rem!important;
+  }
+  .carousel-caption h5 {
+    font-size: 7px;
+  }
+  .carousel-caption h1 {
+    font-size: 17px;
+  }
+  .carousel-caption button {
+    padding: 3.5px 9px;
+  }
+  .carousel-caption {
+    bottom: 7%;
+  }
+  .proyectos {
+    margin: 22px auto;
+  }
+  .my-5 {
+    margin-top: 1rem!important;
+  }
+  .proyectos .col-md-4, .servicios .col-md-4 {
+    width: 59%;
+    margin: 21px 0px;
+  }
+  .proytext p {
+    width: 75%;
+    margin: 0;
+  }
+  .proyectos button {
+    font-size: 10px;
+    left: 52%;
+  }
+  .pt-4 {
+    padding-top: 0px;
+  }
+  .pt-5 {
+    padding-top: 2rem!important;
+  }
+  footer img{
+    width: 24%;
+    margin: 10px 0px;
+  }
+  footer .col-md-7 {
+    width: 100%;
+    margin: 10px 0px;
+  }
+  footer .col-md-2.rs {
+    flex: 0 0 auto;
+    width: 100%;
+  }
+  footer .justify-content-end {
+    justify-content: start!important;
+    padding: 0px 15px;
+  }
+  
+  footer .rsociales img.fb,
+  footer .rsociales img.in,
+  footer .rsociales img.ins{
+    width: 22px;
+  }
+  footer .rsociales {
+    width: 17% !important;
+  } 
+  footer div.container{
+    width: 95%;
+  }
+  .pb-5 {
+    padding-bottom: 3rem!important;
+  }
+  .mb-5 {
+    margin-bottom: -1rem!important;
+  }
+  .container, .container-md, .container-sm {
+    max-width: 364px;
+  }
+  .p-rzavala-d .col-md-6.img-rzavala-1,
+  .p-catari-d .col-md-6.img-catari-1 {
+    min-height: 350px;
+  }
+  .icons .justify-content-center {
+    justify-content: space-between !important;
+  }
+
+  .icons{
+    padding-bottom: 0rem!important;
+  }
+  .download .col-2{
+    padding: 4px;
+  }
+  .t-rzavala .m-5,
+  .t-catari .m-5 {
+    margin: 0rem!important;
+  }
+
+  .form-control {
+    font-size: 10px !important;
+    padding: 11px 23px;
+  }
+  .form button {
+    padding: 8px 0px;
+    font-size: 12px;
+  }
+  .slide-nosotros img{
+    min-height: 138px;
+  }
+}
+
+@media only screen and (max-width: 375px){
+  .proytext p {
+    width: 84%;
+    margin: 0;
+  }
+  
+  .carousel-caption {
+    right: 21% !important;
+    left: 21% !important;
+  }
+  .container, .container-md, .container-sm {
+    max-width: 322px;
+  }
+
+  .download .w-50 {
+    width: 71%!important;
+  }
+  .proyectos .col-md-4, .servicios .col-md-4 {
+    width: 65%;
+  }
+  .servtext {
+    height: 201px;
+    margin: 18px 0px;
+  }
+  .nosotros img {
+    width: 56%;
+    margin: 0px 45px;
+  }
+  .respaldo .col-md-4 {
+    width: 80% !important;
+  }
+  .p-rzavala-d .col-md-6.img-rzavala-1,
+  .p-catari-d .col-md-6.img-catari-1 {
+    min-height: 306px;
+  }
+  .img-catari-logo img {
+    width: 52px;
+  }
+  .container, .container-md, .container-sm {
+    max-width: 309px;
+  }
+  .p-rzavala-d h5,
+  .p-catari-d h5 {
+    font-size: 14px !important;
+  }
+  .p-rzavala-d .list-group,
+  .p-catari-d .list-group {
+    font-size: 11px;
+  }
+  .contactenos .col-md-4.img-contacto {
+    min-height: 204px;
+  }
+}
+
+@media only screen and (max-width: 320px){
+  .proyectos .col-md-4, .servicios .col-md-4 {
+    width: 64%;
+    margin: 21px 0px;
+  }
+  .proytext p {
+    width: 94%;
+    margin: 0;
+  }
+  .proytext {
+    height: 114px;
+  }
+  .servtext {
+    height: 227px;
+  }
+  .nosotros img {
+    width: 50%;
+    margin: 0px 55px;
+  }
+  .respaldo .col-md-4 {
+    width: 80% !important;
+  }
+  .container, .container-md, .container-sm {
+    max-width: 269px;
+  }
+  .proyectos .col-md-4, .servicios .col-md-4 {
+    width: 88%;
+    margin: 8px 0px;
+  }
+  .slide-nosotros img {
+    min-height: 90px;
+  }
+  .container, .container-md, .container-sm {
+    max-width: 272px;
+  }
+  .nosotros img {
+    width: 74%;
+    margin: 0px 25px;
+  }
+  .container.di-cons {
+    width: 100%!important;
+  }
+  .p-rzavala-d .col-md-6.img-rzavala-1,
+  .p-catari-d .col-md-6.img-catari-1 {
+    min-height: 256px;
+  }
+  .p-5 {
+    padding: 18px !important;
+  }
+  p {
+    font-size: 8px;
+  }
+  .w-25 {
+    width: 39%!important;
+  }
+}
+
+@media only screen and (max-width: 280px){
+  p {
+    font-size: 10px;
+  }
+  .proyectos .col-md-4, .servicios .col-md-4 {
+    width: 67%;
+    margin: 21px 0px;
+  }
+  .proytext p {
+    width: 71%;
+    font-size: 10px;
+  }
+  .linea-red {
+    width: 34.5%;
+    margin: 9px 0px;
+  }
+  .proyectos .col-md-4, .servicios .col-md-4 {
+    width: 84%;
+    margin: 16px 0px;
+  }
+  .button-escribenos.visible {
+    background-position: 359px 10px;
+    background-size: 17px;
+  }
+  .form-flotante-2 .button-escribenos {
+    height: 31px;
+    line-height: 32px;
+    top: 184px;
+    right: 61px;
+    background-position: 359px 4px;
+  }
+  .download .w-50 {
+    width: 78%!important;
+  }
+  .container, .container-md, .container-sm {
+    max-width: 215px;
+  }
+  .p-rzavala-d .col-md-6.img-rzavala-1 
+  .p-catari-d .col-md-6.img-catari-1 {
+    min-height: 197px;
+  }
+  .img-catari-logo {
+    height: 15%;
+  }
+  .p-rzavala-d .list-group,
+  .p-catari-d .list-group {
+    font-size: 10px;
+  }
+  .t-info {
+    padding: 18px 29px;
+  }
+  .contactenos .col-md-4.img-contacto {
+    min-height: 155px;
+  }
+  .container, .container-md, .container-sm {
+    max-width: 279px;
+  }
+  .g-recaptcha {
+    transform: scale(0.7) !important;
+    transform-origin: 0 0;
+  }
+  .form .w-25 {
+    width: 100%!important;
+  }
+  
+}
+
+@media print,
+  (-webkit-min-device-pixel-ratio: 1.25),
+  (min-resolution: 1.25dppx),
+  (min-resolution: 120dpi) {
+  /* Style adjustments for high resolution devices */
+}
+
+/* ==========================================================================
+   Print styles.
+   Inlined to avoid the additional HTTP request:
+   https://www.phpied.com/delay-loading-your-print-css/
+   ========================================================================== */
+
+@media print {
+  *,
+  *::before,
+  *::after {
+    background: #fff !important;
+    color: #000 !important;
+    /* Black prints faster */
+    box-shadow: none !important;
+    text-shadow: none !important;
+  }
+
+  a,
+  a:visited {
+    text-decoration: underline;
+  }
+
+  a[href]::after {
+    content: " (" attr(href) ")";
+  }
+
+  abbr[title]::after {
+    content: " (" attr(title) ")";
+  }
+
+  /*
+   * Don't show links that are fragment identifiers,
+   * or use the `javascript:` pseudo protocol
+   */
+  a[href^="#"]::after,
+  a[href^="javascript:"]::after {
+    content: "";
+  }
+
+  pre {
+    white-space: pre-wrap !important;
+  }
+
+  pre,
+  blockquote {
+    border: 1px solid #999;
+    page-break-inside: avoid;
+  }
+
+  /*
+   * Printing Tables:
+   * https://web.archive.org/web/20180815150934/http://css-discuss.incutio.com/wiki/Printing_Tables
+   */
+  thead {
+    display: table-header-group;
+  }
+
+  tr,
+  img {
+    page-break-inside: avoid;
+  }
+
+  p,
+  h2,
+  h3 {
+    orphans: 3;
+    widows: 3;
+  }
+
+  h2,
+  h3 {
+    page-break-after: avoid;
+  }
+}
+
